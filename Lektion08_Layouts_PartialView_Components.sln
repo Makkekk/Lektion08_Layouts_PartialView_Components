@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31919.166
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave01_Layouts_Sections", "Opgave01_Layouts_Sections\Opgave01_Layouts_Sections.csproj", "{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Eksempler", "Eksempler", "{587F781F-CBD3-4C89-9538-5755D8ACEA49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PartialAndComponents", "PartialAndComponents\PartialAndComponents.csproj", "{D9860628-9438-4742-8065-53D287CEBB47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Layouts", "Layouts\Layouts.csproj", "{826DFAB1-4128-43AB-BAAE-0F67E337651E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Opgaver", "Opgaver", "{4C6C40A1-A753-452B-B025-15BFB4552029}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Opgave02_PartielView_ViewComponent", "Opgave02_PartielView_ViewComponent\Opgave02_PartielView_ViewComponent.csproj", "{7558B53D-564A-440E-901D-918F2B29038A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9860628-9438-4742-8065-53D287CEBB47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9860628-9438-4742-8065-53D287CEBB47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9860628-9438-4742-8065-53D287CEBB47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9860628-9438-4742-8065-53D287CEBB47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{826DFAB1-4128-43AB-BAAE-0F67E337651E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{826DFAB1-4128-43AB-BAAE-0F67E337651E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{826DFAB1-4128-43AB-BAAE-0F67E337651E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{826DFAB1-4128-43AB-BAAE-0F67E337651E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7558B53D-564A-440E-901D-918F2B29038A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7558B53D-564A-440E-901D-918F2B29038A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7558B53D-564A-440E-901D-918F2B29038A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7558B53D-564A-440E-901D-918F2B29038A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D9860628-9438-4742-8065-53D287CEBB47} = {587F781F-CBD3-4C89-9538-5755D8ACEA49}
+		{826DFAB1-4128-43AB-BAAE-0F67E337651E} = {587F781F-CBD3-4C89-9538-5755D8ACEA49}
+		{2B0B3A17-9B80-4334-9BF8-AE35DCDCC83F} = {4C6C40A1-A753-452B-B025-15BFB4552029}
+		{7558B53D-564A-440E-901D-918F2B29038A} = {4C6C40A1-A753-452B-B025-15BFB4552029}
+	EndGlobalSection
+EndGlobal
+

@@ -1,0 +1,10 @@
+﻿@model Person
+
+<h1>Vis en person</h1>
+
+@await Component.InvokeAsync("VisEnPerson", Model)
+
+@* Partial view version:
+@await Html.PartialAsync("VisPersonerPartialView", Model)
+*@
+

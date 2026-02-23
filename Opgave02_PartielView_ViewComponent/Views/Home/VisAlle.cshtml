@@ -1,0 +1,7 @@
+﻿@model List<Person>
+
+<h1>Vis alle personer</h1>
+@foreach (var person in Model)
+{
+    @await Component.InvokeAsync("VisEnPerson", person)
+}
